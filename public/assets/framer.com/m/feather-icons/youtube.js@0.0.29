@@ -1,0 +1,8 @@
+/*
+ * youtube (feather-icons/youtube@0.0.29)
+ *
+ * Learn More: https://www.framer.com/asset-urls
+ */
+
+export * from "https://framerusercontent.com/modules/ZuBVnoyii2WlmtbiS8QX/JH8llR7IO1LicpGol7yv/youtube.js"
+export { default } from "https://framerusercontent.com/modules/ZuBVnoyii2WlmtbiS8QX/JH8llR7IO1LicpGol7yv/youtube.js"

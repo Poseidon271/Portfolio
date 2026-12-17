@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# General build output
+build/
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+.env.local
+
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+
+.vercel/
+*.tsbuildinfo
+
+# Previous Git history backup
+.git-old/
+
+# Exclude Framer authentication artifact
+/public/assets/api.framer.com/auth/web/access-token.01osm90
+
+/scratch_inspect.js
+/?=?api[_-]?keys?=?neon.tech?sk_live_?sk_test_)? --name-only

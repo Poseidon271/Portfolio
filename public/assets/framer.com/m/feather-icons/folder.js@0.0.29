@@ -1,0 +1,8 @@
+/*
+ * folder (feather-icons/folder@0.0.29)
+ *
+ * Learn More: https://www.framer.com/asset-urls
+ */
+
+export * from "https://framerusercontent.com/modules/xJJdXhPU7EDLhjBfqo4A/ZU99O9GPjLrkVvDHvwHL/folder.js"
+export { default } from "https://framerusercontent.com/modules/xJJdXhPU7EDLhjBfqo4A/ZU99O9GPjLrkVvDHvwHL/folder.js"

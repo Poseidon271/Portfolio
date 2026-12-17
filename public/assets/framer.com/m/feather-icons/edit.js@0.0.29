@@ -1,0 +1,8 @@
+/*
+ * edit (feather-icons/edit@0.0.29)
+ *
+ * Learn More: https://www.framer.com/asset-urls
+ */
+
+export * from "https://framerusercontent.com/modules/mkUjlzycZulCVdj0uDiw/athnAqr0XmCrjU8SRlzH/edit.js"
+export { default } from "https://framerusercontent.com/modules/mkUjlzycZulCVdj0uDiw/athnAqr0XmCrjU8SRlzH/edit.js"

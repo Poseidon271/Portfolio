@@ -1,0 +1,8 @@
+/*
+ * briefcase (feather-icons/briefcase@0.0.29)
+ *
+ * Learn More: https://www.framer.com/asset-urls
+ */
+
+export * from "https://framerusercontent.com/modules/8ggQN952kOgMMhYF0L74/2lCwTMz15aEb4LRWk0CF/briefcase.js"
+export { default } from "https://framerusercontent.com/modules/8ggQN952kOgMMhYF0L74/2lCwTMz15aEb4LRWk0CF/briefcase.js"
