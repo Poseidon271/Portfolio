@@ -1,6 +1,6 @@
-# sweet-fancy-884579.framer.app
+# Aditya Portfolio
 
-An exact copy of the published site, in a Next.js project.
+Personal portfolio website for Aditya Pratap Sisodia, built with Next.js App Router and Framer static exports.
 
 ```bash
 npm install

@@ -19,7 +19,22 @@ export async function generateMetadata({
   const { slug } = await params
   const article = getBlogArticle(slug)
   return article
-    ? { title: `${article.title} | Aditya`, description: article.description }
+    ? {
+        title: `${article.title} | Aditya`,
+        description: article.description,
+        openGraph: {
+          type: "article",
+          title: `${article.title} | Aditya`,
+          description: article.description,
+          images: [article.image],
+        },
+        twitter: {
+          card: "summary_large_image",
+          title: `${article.title} | Aditya`,
+          description: article.description,
+          images: [article.image],
+        },
+      }
     : { title: "Article not found | Aditya" }
 }
 

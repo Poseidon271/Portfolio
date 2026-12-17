@@ -1,3 +1,4 @@
+import type { Metadata } from "next"
 import Link from "next/link"
 import { PortfolioNavbar } from "@/components/portfolio/PortfolioNavbar"
 import { ProfileSidebar } from "@/components/portfolio/ProfileSidebar"
@@ -5,9 +6,21 @@ import { ContactCta } from "@/components/portfolio/ContactCta"
 import { BLOG_ARTICLES } from "@/lib/blog-articles"
 import "@/components/portfolio/portfolio-layout.css"
 
-export const metadata = {
-  title: "Development Insights | Aditya",
-  description: "Project notes, development learnings, and community insights from Aditya.",
+export const metadata: Metadata = {
+  title: "Aditya | Blog",
+  description: "Project notes, development learnings, and community insights from Aditya Pratap Sisodia.",
+  openGraph: {
+    type: "website",
+    title: "Aditya | Blog",
+    description: "Project notes, development learnings, and community insights from Aditya Pratap Sisodia.",
+    images: ["/og-image.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Aditya | Blog",
+    description: "Project notes, development learnings, and community insights from Aditya Pratap Sisodia.",
+    images: ["/og-image.png"],
+  },
 }
 
 export default function BlogIndexPage() {
